@@ -1,0 +1,5 @@
+{
+  "name": "FitTrack Daily by WY",
+  "description": "A beautiful and interactive tracker for daily weight fluctuations and running sessions, featuring visual analytics and persistent storage.",
+  "requestFramePermissions": []
+}
